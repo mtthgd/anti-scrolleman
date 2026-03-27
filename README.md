@@ -32,5 +32,5 @@ cd anti-scrolleman
 ```source .venv/bin/activate```
 
 
-# ▶️ Lancement
+# Lancement
 ```uv run python main.py```
